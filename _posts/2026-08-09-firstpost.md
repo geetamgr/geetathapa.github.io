@@ -3,7 +3,7 @@ title: "Starting A Blog Hosted On Github Pages"
 date: 2026-08-09 00:00:00 +0800
 categories: [Blogging, Tutorial]
 tags: [github-pages, blog, personal blog, jekyll]
-author: geeta
+author: geeta thapa
 description: "Step-by-step guide to setting up a personal blog using Jekyll and GitHub Pages with custom domain configuration."
 ---
 
