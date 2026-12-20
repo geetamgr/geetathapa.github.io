@@ -1,0 +1,14 @@
+### Azure End-to-End Real-Time Data Engineering Platform
+
+Designed and developed an end-to-end Azure Data Engineering solution combining real-time event streaming and batch ingestion using Azure Event Hubs, Azure Data Factory, ADLS Gen2 and Azure Databricks.
+
+- Implemented metadata-driven ingestion pipelines using Azure Data Factory, REST APIs, parameterised datasets, Lookup and ForEach activities.
+- Integrated real-time event streams through Azure Event Hubs and processed streaming and batch data using Apache Spark and Spark Declarative Pipelines.
+- Developed reusable SQL transformations using Jinja templates, incremental processing and watermarking to handle late-arriving events.
+- Implemented Bronze, Silver and Gold Medallion Architecture, creating a unified Silver OBT and Gold-layer dimensional model.
+- Developed fact and dimension tables using AUTO CDC for historical data management and Slowly Changing Dimensions.
+- Automated dependent pipeline execution using Databricks Jobs and scheduled workflows.
+
+**Technologies:** Azure Event Hubs, Azure Data Factory, ADLS Gen2, Azure Databricks, Apache Spark, PySpark, SQL, Kafka, Jinja, Spark Declarative Pipelines and Delta Lake.
+
+<img src="https://images.openai.com/static-rsc-4/cXeq7DYJrsJOEApRP5CmNwaKMgVs4HtIk8WN8ZZElytBylqaeSA34wk5PfsBtsPwkYQXrkIsepMNDsR6ETDPv4BCPZ1gT9-fqMtvK52AOBjRH8wXhtIs1zcFYoNe6yB56w2SM9psetL_np66PyNDYni1bHeTB1oHRvOP4uU__aaQ7sWeJxwU7vJUEKcftPSl?purpose=fullsize" alt="Azure Data Engineering">
